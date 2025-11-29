@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Deportivo Azul - Página Oficial</title>
+    <link rel="icon" type="image/png" href="img/logo.webp">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="encabezado">
+        <h1>Club Deportivo Azul</h1>
+        <img src="img/logo.webp" alt="logo" width="100">
+        <p>Pasíon, Tradición y Gloria desde 1920</p>
+
+    </header>
+
+    <nav class="menu">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#noticias">Noticias Destacadas</a></li>
+            <li><a href="#jugadores">Jugadores Destacadas</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#momentos">Momentos Destacadas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+
+    </nav>
+    
+    <main>
+        <section id="Inicio">
+            <h2>Bienvenidos al Club Deportivo Azul</h2>
+            <p>Somos más que un equipo de fútbol, somos una familia. Con más de 100 de historia, representamos los valores del deporte, la dedicación y el trabajo en equipo.</p>
+
+            <h3>Próximo Partido</h3>
+            <p><strong>CD Azul vs Real Esperanza</strong></p>
+            <p>Estadio Azul - Sábado 15 de junio, 20:00h</p>
+            <p><a href="entradas.html">¡COnsigue tus entradas aquí!<a></p>
+
+            <h3>Último Resultado</h3>
+            <p>CD Azul 3 - 1 Atlético Norte</p>
+            <p>Goles: Martinez (2), Rodriguez</p>
+        </section>
+
+        <section id="noticias">
+            <h2>Notcicias Destacadas</h2>
+
+            <article>
+                <h3>Nueva contratación: Diego Torres</h3>
+                <p>El Club Deportivo Azul anuncia la incorporación del mediocampista Diego Torres, proveniente del FC Victoria. Con 28 años y amplia experiencia en primera división, se espera que fortalezca nuestro centro del campo.</p>
+                <p><em>Publicado: 5 de junio, 2023</em></p>
+
+            </article>
+
+            <article>
+                <h3>Inaguración de la nueva academia juvenil</h3>
+                <p>Este mes hemos inaugurado nuestras nuevas instalaciones para la academia de fútbol base, con capacidad para 200 jóvenes entre 6 y 18 años. Un paso mas en nuestro compromiso con el desarrollo del fútbol local.</p>
+                <p><em>Publicado: 1 de junio, 2023</em></p>
+
+            
+            </article>
+
+        </section>
+
+        <section id="jugadores">
+            <h2>Jugadores Destacados</h2>
+            <table>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Posición</th>
+                    <th>Partidos</th>
+                    <th>Goles</th>
+
+                </tr>
+                <tr>
+                    <td>Carlos Martínez</td>
+                    <td>Delantero</td>
+                    <td>24</td>
+                    <td>15</td>
+
+                </tr>
+                <tr>
+                    <td>Javier Rodríguez</td>
+                    <td>Centrocampista</td>
+                    <td>26</td>
+                    <td>8</td>
+
+                </tr>
+                <tr>
+                    <td>Miguel Sánchez</td>
+                    <td>Portero</td>
+                    <td>28</td>
+                    <td>-</td>
+
+                </tr>
+
+            </table>
+            <p><a href="jugadores.html">Ver plantilla completa</a></p>
+        </section>
+        
+        <section id="Galería">
+
+            <h2>Galería</h2>
+            <img src="img/equipo.jpg" alt="Equipo celebrando gol" width="300">
+            <img src="img/estadio.jpg" alt="Estadio lleno" width="300">
+            <img src="img/entrenamiento.jpg" alt="Entrenamiento" width="300">
+            <p><a href="galeria.html">Ver más fotos</a></p>
+
+        </section>
+
+        <section id="Momentos">
+            <h2>Momentos Destacados</h2>
+            <!--Insertar video youtube-->
+            <p>Revive los mejores momentos de nuestra última victoria 3-1 contra el Atlético Norte.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto con Nosotros</h2>
+            <form action="#">
+                <fieldset>
+                    <legend>Información personal</legend>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required><br><br>
+
+                    <label for="email">Correo electrónico:</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+
+                    <label for="telefono">Teléfono (opcional):</label><br>
+                    <input type="tel" id="telefono" name="telefono"><br><br>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tu Mensaje</legend>
+                    <label for="asunto">Asunto:</label><br>
+                    <select name="asunto" name="asutno">
+                        <option value="general">Consulta general</option>
+                        <option value="entradas">Información sobre entradas</option>
+                        <option value="socios">Informaciónpara socios</option>
+                        <option value="prensa">Prensa y medios</option>
+                        <option value="otros">Otros</option>
+                    </select><br><br>
+
+                    <label for="mensaje">Mensaje</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea><br><br>
+
+                    <label for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="si">
+                        Suscribirme al boletín de noticias 
+                    </label><br><br>
+
+                </fieldset>
+
+                <input type="submit" value="Enviar Mensaje">
+                <input type="reset" value="Limpiar Formulario">
+            </form>
+        </section>
+
+
+
+    </main>
+
+    <footer>
+        <section>
+            <div>
+                <h3>Club Deportivo Azul</h3>
+                <p>Av. del Deporte, 123</p>
+                <p>28000 Ciudad Azul</p>
+                <p>Teléfono: +34 912 345 678</p>
+                <p>Email: info@clubdeportivoazul.es</p>
+            </div>
+        </section>
+    </footer>
+    
+</body>
+
+
+</html>
